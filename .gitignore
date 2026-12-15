@@ -1,0 +1,5 @@
+# 私鑰永遠不進這個 repo
+*.key
+*.pem
+*private*
+.env*
